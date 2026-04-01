@@ -1,0 +1,10 @@
+[TELA DO JOGO]
+- Fundo do jogo
+- Backgrounds
+- Importar Sprites
+- Configurar room
+- Crias as layers do background e colocar as sprites
+
+[TELA INICIAL]
+
+[LOJA]
