@@ -1,0 +1,5 @@
+[TELA DO JOGO]
+
+[TELA INICIAL]
+
+[LOJA]

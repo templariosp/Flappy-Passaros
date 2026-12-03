@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"nt_tarefas",
   "name":"nt_tarefas",
   "parent":{
